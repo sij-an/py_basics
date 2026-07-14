@@ -1,3 +1,4 @@
+#A simple python code to identify your password's strength
 password = input("Enter your password: ")
 
 length = len(password)
